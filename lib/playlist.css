@@ -1,0 +1,17 @@
+@media (max-width: 1023px) {
+    .video-player-container {
+      position: sticky;
+      /* The header is roughly 4rem (64px) high. Sticking below it. */
+      top: 4rem;
+      /* z-index should be less than the header (50) but high enough to cover content. */
+      z-index: 49;
+      background-color: white;
+    }
+  }
+
+.active-highlight {
+    /* Add a prominent border and a slight box-shadow to make it stand out */
+    border: 2px solid #2563eb; /* A strong blue color */
+    box-shadow: 0 4px 14px 0 rgba(37, 99, 235, 0.25);
+    transform: scale(1.02);
+}
